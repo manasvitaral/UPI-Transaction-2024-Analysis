@@ -388,7 +388,7 @@ UPI-Transactions-Analysis-2024/
 
 # 👤 Author
 
-**\[Manasvi Taral\]**\
+**\Manasvi Taral\**\
 Data Analytics \| Power BI \| Data Visualisation
 
 ------------------------------------------------------------------------
