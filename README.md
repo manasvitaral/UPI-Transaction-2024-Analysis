@@ -1,10 +1,10 @@
 # UPI Transactions Analysis -- 2024 \| Power BI Dashboard
 
-An interactive Power BI dashboard for exploring UPI transaction trends,
-customer behaviour, bank performance, geographical patterns, payment
-failures, and fraud-flagged transactions.
+### **UPI Transaction Analysis \| Power BI Data Analytics Project**
 
-## Project Overview
+------------------------------------------------------------------------
+
+# 📝 Short Description
 
 This project analyses 250,000 UPI transaction records from 2024 to
 understand how transactions are performed across merchant categories,
@@ -13,16 +13,43 @@ dashboard turns transaction-level data into visual insights that can
 help identify performance patterns, areas requiring investigation, and
 potential business opportunities.
 
-## Tech Stack
+------------------------------------------------------------------------
 
--   **Microsoft Power BI Desktop** -- dashboard development and data
+# 🎯 Project Purpose
+
+The goal of this dashboard is to provide a consolidated view of UPI
+transaction performance in 2024 and answer business questions such as:
+
+-   How many transactions were performed, and what was their total
+    value?
+-   Which transaction types and merchant categories contribute most to
+    transaction activity and value?
+-   How do transaction patterns differ across age groups, days, and
+    hours?
+-   How does transaction performance vary across sender and receiver
+    banks?
+-   Which states contribute the most transaction volume and value?
+-   What patterns appear in failed and fraud-flagged transactions?
+-   What areas should management investigate or prioritise?
+
+------------------------------------------------------------------------
+
+# 🛠 Tech Stack
+
+The dashboard was built using the following technologies:
+
+-   **Microsoft Power BI Desktop** -- Dashboard development and data
     visualisation
--   **Power Query** -- data preparation and transformation
--   **DAX (Data Analysis Expressions)** -- calculated columns, measures,
+-   **Power Query** -- Data preparation and transformation
+-   **DAX (Data Analysis Expressions)** -- Calculated columns, measures,
     and KPIs
--   **CSV** -- source dataset format
+-   **CSV** -- Source dataset format
 
-## Data Source
+------------------------------------------------------------------------
+
+# 📂 Data Source
+
+**Source:** Kaggle
 
 -   **Dataset:** [UPI Transactions 2024 Dataset --
     Kaggle](https://www.kaggle.com/datasets/skullagos5246/upi-transactions-2024-dataset)
@@ -61,11 +88,17 @@ transaction records or official NPCI statistics. Fraud flags represent
 records marked by the dataset; they should not automatically be
 interpreted as independently confirmed fraud cases.
 
-## Business Problem and Project Goal
+------------------------------------------------------------------------
+
+# ⭐ Dashboard Features & Highlights
+
+## 📌 Business Problem
 
 Digital payment platforms need to understand transaction activity,
 monitor payment reliability, recognise customer and merchant patterns,
 and identify transactions that may require fraud investigation.
+
+## 🎯 Goal of the Dashboard
 
 The goal of this dashboard is to provide a consolidated view of UPI
 transaction performance in 2024 and answer business questions such as:
@@ -82,70 +115,125 @@ transaction performance in 2024 and answer business questions such as:
 -   What patterns appear in failed and fraud-flagged transactions?
 -   What areas should management investigate or prioritise?
 
-## Dashboard Features and Highlights
+------------------------------------------------------------------------
 
-The report is organised into the following pages:
+# 📊 Dashboard Walkthrough
 
-### 1. Executive Overview
+## 1️⃣ Executive Overview
 
--   KPI cards for total transactions, total transaction value, average
-    transaction amount, success rate, and failure rate.
--   Monthly transaction trends.
--   Transaction status distribution.
--   High-level summary of overall UPI activity.
+This page provides a high-level summary of overall UPI activity.
 
-### 2. Transaction Types & Merchant Analysis
+### KPIs and Visuals
 
--   Transaction volume by transaction type.
--   Transaction value and volume by merchant category.
--   Average transaction amount comparisons.
--   Merchant-category failure-rate analysis.
+-   Total transactions
+-   Total transaction value
+-   Average transaction amount
+-   Success rate
+-   Failure rate
+-   Monthly transaction trends
+-   Transaction status distribution
 
-### 3. Customer Behavior
+## 2️⃣ Transaction Types & Merchant Analysis
 
--   Transaction activity by sender age group.
--   Weekday versus weekend activity.
--   Hourly transaction patterns.
--   Average transaction amount by age group.
--   Day-of-week and device-related comparisons.
+This page analyses transaction activity across transaction types and
+merchant categories.
 
-### 4. Bank Performance
+### Visuals
 
--   Sender-bank and receiver-bank transaction volumes.
--   Bank-wise transaction values.
--   Sender-side and receiver-side failure-rate comparisons.
--   Average transaction amount by sender bank.
+-   Transaction volume by transaction type
+-   Transaction value and volume by merchant category
+-   Average transaction amount comparisons
+-   Merchant-category failure-rate analysis
 
-### 5. Geographical Analysis
+## 3️⃣ Customer Behavior
 
--   State-wise transaction volume map.
--   Transaction value and average transaction amount by state.
--   State-wise failure rates and failed transaction counts.
--   Success and failure distribution across states.
+This page explores transaction patterns across customer age groups,
+days, and hours.
 
-### 6. Fraud Detection
+### Visuals
 
--   Fraud-flagged transaction count and rate.
--   Average transaction amount: flagged versus non-flagged.
--   Fraud-flag rates by merchant category.
+-   Transaction activity by sender age group
+-   Weekday versus weekend activity
+-   Hourly transaction patterns
+-   Average transaction amount by age group
+-   Day-of-week and device-related comparisons
+
+## 4️⃣ Bank Performance
+
+This page compares transaction performance across sender and receiver
+banks.
+
+### Visuals
+
+-   Sender-bank and receiver-bank transaction volumes
+-   Bank-wise transaction values
+-   Sender-side and receiver-side failure-rate comparisons
+-   Average transaction amount by sender bank
+
+## 5️⃣ Geographical Analysis
+
+This page explores UPI transaction patterns across Indian states.
+
+### Visuals
+
+-   State-wise transaction volume map
+-   Transaction value and average transaction amount by state
+-   State-wise failure rates and failed transaction counts
+-   Success and failure distribution across states
+
+## 6️⃣ Fraud Detection
+
+This page analyses fraud-flagged transactions and identifies patterns
+that may require further investigation.
+
+### Visuals
+
+-   Fraud-flagged transaction count and rate
+-   Average transaction amount: flagged versus non-flagged
+-   Fraud-flag rates by merchant category
 -   Flagged transaction counts by transaction type, sender age group,
-    hour, and sender bank.
--   Transaction status distribution among fraud-flagged records.
+    hour, and sender bank
+-   Transaction status distribution among fraud-flagged records
 
-### 7. Business Insights & Recommendations
+## 7️⃣ Business Insights & Recommendations
 
--   Three major findings from the analysis.
--   Biggest identified operational concern.
--   Management investigation priorities.
--   Customer segments to focus on.
+The final page summarizes the major findings and potential business
+actions.
+
+### Key Sections
+
+-   Three major findings from the analysis
+-   Biggest identified operational concern
+-   Management investigation priorities
+-   Customer segments to focus on
 -   Recommendations for improving transaction success and monitoring
-    fraud risks.
+    fraud risks
 -   Potential merchant, customer-engagement, and payment-reliability
-    opportunities.
+    opportunities
 
-## Key Findings and Business Insights
+------------------------------------------------------------------------
 
-The analysis highlighted several patterns worth investigating:
+# 💡 Business Impact & Insights
+
+This dashboard provides valuable insights for business leaders and
+decision-makers by:
+
+-   Identifying differences in transaction activity and value across
+    merchant categories.
+-   Highlighting bank-wise and state-wise transaction failure patterns
+    that may require investigation.
+-   Revealing customer transaction patterns across age groups, days, and
+    hours.
+-   Identifying transaction types and merchant categories with more
+    fraud-flagged records.
+-   Supporting operational improvements using data-driven
+    recommendations.
+-   Helping businesses prioritise payment reliability, fraud monitoring,
+    and customer engagement initiatives.
+
+------------------------------------------------------------------------
+
+# 📈 Key Findings
 
 -   **Merchant activity:** Shopping recorded the highest transaction
     value, while Grocery recorded the highest transaction count. This
@@ -170,7 +258,9 @@ of flagged transactions does not necessarily mean a group has a higher
 fraud risk; comparisons of rates and transaction volumes are also
 important.
 
-## Business Recommendations
+------------------------------------------------------------------------
+
+# 🎯 Business Recommendations
 
 Based on the observed patterns, the dashboard suggests that a business
 could:
@@ -192,38 +282,77 @@ potential actions. The dataset does not contain failure reasons,
 confirmed fraud outcomes, or customer identifiers, so it cannot
 establish root causes or individual customer behaviour.
 
-## Screenshots and Demo
+------------------------------------------------------------------------
+
+# 🚀 Future Improvements
+
+-   Integrate live transaction data where an authorised data source is
+    available.
+-   Add transaction failure reasons and error codes to investigate the
+    root causes of failed payments.
+-   Include confirmed fraud outcomes to evaluate fraud-detection
+    performance.
+-   Add customer segmentation when suitable customer-level data is
+    available.
+-   Extend the analysis with additional time-period comparisons.
+
+------------------------------------------------------------------------
+
+# 📷 Dashboard Preview
 
 Add your exported dashboard screenshots to a folder named `screenshots/`
 in the repository, then update the filenames below if needed.
 
-### Dashboard Preview
+-   Executive Overview
 
 ![Executive Overview](screenshots/01-executive-overview.png)
 
-### Dashboard Pages
+-   Transaction Types & Merchant Analysis
 
-  ----------------------------------------------------------------------------------------
-  Page                                Screenshot
-  ----------------------------------- ----------------------------------------------------
-  Executive Overview                  `screenshots/01-executive-overview.png`
+![Transaction Types & Merchant
+Analysis](screenshots/02-transaction-merchant-analysis.png)
 
-  Transaction Types & Merchant        `screenshots/02-transaction-merchant-analysis.png`
-  Analysis                            
+-   Customer Behavior
 
-  Customer Behavior                   `screenshots/03-customer-behavior.png`
+![Customer Behavior](screenshots/03-customer-behavior.png)
 
-  Bank Performance                    `screenshots/04-bank-performance.png`
+-   Bank Performance
 
-  Geographical Analysis               `screenshots/05-geographical-analysis.png`
+![Bank Performance](screenshots/04-bank-performance.png)
 
-  Fraud Detection                     `screenshots/06-fraud-detection.png`
+-   Geographical Analysis
 
-  Business Insights & Recommendations `screenshots/07-conclusion.png`
-  ----------------------------------------------------------------------------------------
+![Geographical Analysis](screenshots/05-geographical-analysis.png)
+
+-   Fraud Detection
+
+![Fraud Detection](screenshots/06-fraud-detection.png)
+
+-   Business Insights & Recommendations
+
+![Business Insights & Recommendations](screenshots/07-conclusion.png)
 
 **Demo:** Add a link to a dashboard walkthrough video or GIF here if
 available.
+
+------------------------------------------------------------------------
+
+# 📂 Project Files
+
+``` text
+UPI-Transactions-Analysis-2024/
+│
+├── UPI Analysis.pbit
+├── README.md
+└── screenshots/
+    ├── 01-executive-overview.png
+    ├── 02-transaction-merchant-analysis.png
+    ├── 03-customer-behavior.png
+    ├── 04-bank-performance.png
+    ├── 05-geographical-analysis.png
+    ├── 06-fraud-detection.png
+    └── 07-conclusion.png
+```
 
 ## How to Open the Project
 
@@ -241,24 +370,9 @@ available.
 > repository only if you have permission to redistribute it; otherwise,
 > provide the Kaggle dataset link above.
 
-## Project Files
+------------------------------------------------------------------------
 
-``` text
-UPI-Transactions-Analysis-2024/
-│
-├── UPI Analysis.pbit
-├── README.md
-└── screenshots/
-    ├── 01-executive-overview.png
-    ├── 02-transaction-merchant-analysis.png
-    ├── 03-customer-behavior.png
-    ├── 04-bank-performance.png
-    ├── 05-geographical-analysis.png
-    ├── 06-fraud-detection.png
-    └── 07-conclusion.png
-```
-
-## Limitations
+# ⚠️ Limitations
 
 -   The source is a synthetic/simulated dataset, not a live UPI
     transaction feed or official NPCI dataset.
@@ -270,7 +384,9 @@ UPI-Transactions-Analysis-2024/
 -   The dataset contains sender-state information; it does not support
     receiver-state or inter-state transaction-flow analysis.
 
-## Author
+------------------------------------------------------------------------
+
+# 👤 Author
 
 **\[Manasvi Taral\]**\
 Data Analytics \| Power BI \| Data Visualisation
