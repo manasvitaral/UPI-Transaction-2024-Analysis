@@ -310,30 +310,29 @@ in the repository, then update the filenames below if needed.
 -   Transaction Types & Merchant Analysis
 
 ![Transaction Types & Merchant
-Analysis](screenshots/Transaction-Type.png)
+Analysis](screenshots/Transaction Type.png)
 
 -   Customer Behavior
 
-![Customer Behavior](screenshots/Customer-Behavior.png)
+![Customer Behavior](screenshots/Customer Behavior.png)
 
 -   Bank Performance
 
-![Bank Performance](screenshots/Bank-Performance.png)
+![Bank Performance](screenshots/Bank Performance.png)
 
 -   Geographical Analysis
 
-![Geographical Analysis](screenshots/Geographical-Analysis.png)
+![Geographical Analysis](screenshots/Geographical Analysis.png)
 
 -   Fraud Detection
 
-![Fraud Detection](screenshots/Fraud-Detection.png)
+![Fraud Detection](screenshots/Fraud Detection.png)
 
 -   Business Insights & Recommendations
 
 ![Business Insights & Recommendations](screenshots/Conclusion.png)
 
-**Demo:** Add a link to a dashboard walkthrough video or GIF here if
-available.
+**Demo:** 
 
 ------------------------------------------------------------------------
 
@@ -346,11 +345,11 @@ UPI-Transactions-Analysis-2024/
 ├── README.md
 └── screenshots/
     ├── Overview.png
-    ├── Transaction-Type.png
+    ├── Transaction Type.png
     ├── Customer Behavior.png
-    ├── Bank-Performance.png
-    ├── Geographical-Analysis.png
-    ├── Fraud-Detection.png
+    ├── Bank Performance.png
+    ├── Geographical Analysis.png
+    ├── Fraud Detection.png
     └── Conclusion.png
 ```
 
