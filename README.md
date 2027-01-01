@@ -305,32 +305,32 @@ in the repository, then update the filenames below if needed.
 
 -   Executive Overview
 
-![Executive Overview](screenshots/01-executive-overview.png)
+![Executive Overview](screenshots/Overview.png)
 
 -   Transaction Types & Merchant Analysis
 
 ![Transaction Types & Merchant
-Analysis](screenshots/02-transaction-merchant-analysis.png)
+Analysis](screenshots/Transaction-Type.png)
 
 -   Customer Behavior
 
-![Customer Behavior](screenshots/03-customer-behavior.png)
+![Customer Behavior](screenshots/Customer-Behavior.png)
 
 -   Bank Performance
 
-![Bank Performance](screenshots/04-bank-performance.png)
+![Bank Performance](screenshots/Bank-Performance.png)
 
 -   Geographical Analysis
 
-![Geographical Analysis](screenshots/05-geographical-analysis.png)
+![Geographical Analysis](screenshots/Geographical-Analysis.png)
 
 -   Fraud Detection
 
-![Fraud Detection](screenshots/06-fraud-detection.png)
+![Fraud Detection](screenshots/Fraud-Detection.png)
 
 -   Business Insights & Recommendations
 
-![Business Insights & Recommendations](screenshots/07-conclusion.png)
+![Business Insights & Recommendations](screenshots/Conclusion.png)
 
 **Demo:** Add a link to a dashboard walkthrough video or GIF here if
 available.
@@ -345,13 +345,13 @@ UPI-Transactions-Analysis-2024/
 ├── UPI Analysis.pbit
 ├── README.md
 └── screenshots/
-    ├── 01-executive-overview.png
-    ├── 02-transaction-merchant-analysis.png
-    ├── 03-customer-behavior.png
-    ├── 04-bank-performance.png
-    ├── 05-geographical-analysis.png
-    ├── 06-fraud-detection.png
-    └── 07-conclusion.png
+    ├── Overview.png
+    ├── Transaction-Type.png
+    ├── Customer Behavior.png
+    ├── Bank-Performance.png
+    ├── Geographical-Analysis.png
+    ├── Fraud-Detection.png
+    └── Conclusion.png
 ```
 
 ## How to Open the Project
@@ -364,11 +364,6 @@ UPI-Transactions-Analysis-2024/
 4.  Apply the required data-source settings and refresh the report.
 5.  Explore the report pages and interact with the available visuals and
     filters.
-
-> The `.pbit` file is a Power BI template. It may prompt you to
-> configure the data source when opened. Include the source CSV in your
-> repository only if you have permission to redistribute it; otherwise,
-> provide the Kaggle dataset link above.
 
 ------------------------------------------------------------------------
 
