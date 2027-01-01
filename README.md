@@ -310,23 +310,23 @@ in the repository, then update the filenames below if needed.
 -   Transaction Types & Merchant Analysis
 
 ![Transaction Types & Merchant
-Analysis](screenshots/Transaction Type.png)
+Analysis](screenshots/Transaction%20Type.png)
 
 -   Customer Behavior
 
-![Customer Behavior](screenshots/Customer Behavior.png)
+![Customer Behavior](screenshots/Customer%20Behavior.png)
 
 -   Bank Performance
 
-![Bank Performance](screenshots/Bank Performance.png)
+![Bank Performance](screenshots/Bank%20Performance.png)
 
 -   Geographical Analysis
 
-![Geographical Analysis](screenshots/Geographical Analysis.png)
+![Geographical Analysis](screenshots/Geographical%20Analysis.png)
 
 -   Fraud Detection
 
-![Fraud Detection](screenshots/Fraud Detection.png)
+![Fraud Detection](screenshots/Fraud%20Detection.png)
 
 -   Business Insights & Recommendations
 
